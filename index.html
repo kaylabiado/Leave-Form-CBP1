@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEAVE FORM</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div style="text-align: center;">
+        <button class="print-btn" onclick="window.print()">Print Form</button>
+    </div>
+
+    <header class="header">
+        <img src="CBP1 Logo.jpg" alt="logo" class="logo">
+        <div class="header-text">
+            <h2>CENTRAL BUSINESS PARK 1-ISLAND A ASSOCIATION INC.</h2>
+            <p>G/F One Ecom Center, Harbor Drive, MOA Complex, Pasay City 1300</p>
+            <p>Telephone No: (02) 8822-0264 Email: info.cbp1a@gmail.com</p>
+        </div>
+    </header>
+
+    <div class="form">
+
+        <h3 class="title">APPLICATION FOR LEAVE OF ABSENCE / UNDERTIME</h3>
+
+        <div class="grid-2">
+            <div>
+                <label>Employee's Name:</label>
+                <input type="text">
+            </div>
+        </div>
+
+        <div class="grid-2">
+            <div>
+                <label>Department:</label>
+                <input type="text">
+            </div>
+            <div>
+                <label>Date Filed:</label>
+                <input type="date">
+            </div>
+        </div>
+
+        <div class="section">
+            <label>* Submit it to HR Department at least 3 days prior to the scheduled vacation leave.</label><br>
+            <label>* Submit it day after sick leave; 2 days w/ medical certificate</label><br>
+            <label>* Submit it 3 months before expected delivery</label><br>
+            <label>* Submit it 2 hours before Undertime</label>
+
+
+            <div class="leave-section">
+
+                <p>I would like to apply for (please check):</p>
+
+                <div class="leave-row space-between">
+
+                    <div class="group">
+                        <label><input type="checkbox"> Vacation Leave</label>
+                        <label><input type="checkbox"> Paternity Leave</label>
+                    </div>
+
+                    <div class="group">
+                        <label><input type="checkbox"> With Pay</label>
+                        <label><input type="checkbox"> Without Pay</label>
+                    </div>
+
+                </div>
+
+                <div class="leave-row">
+                    <label><input type="checkbox"> Sick Leave</label>
+
+                    <label>
+                        <input type="checkbox"> Emergency Leave / Others:
+                        <textarea class="line small-input auto-expand" rows="1"></textarea> </label>
+                </div>
+
+                <div class="leave-row full">
+                    <label>Purpose / Reason:</label>
+                    <textarea class="line full-input auto-expand" rows="1"></textarea>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="row-line">
+            <label>Date of Leave/Undertime:</label>
+            <span>From:</span><input type="date">
+            <span>To:</span><input type="date">
+            <span>Total:</span><input type="text">
+        </div>
+
+        <div class="row-line">
+            <label>Time:</label>
+            <span>From:</span><input type="date">
+            <span>To:</span><input type="date">
+            <span>Total:</span><input type="text">
+        </div>
+
+        <div class="row-line reason-box">
+            <label>Reason for Leave/Undertime:</label>
+            <textarea></textarea>
+        </div>
+
+        <div class="signatures">
+
+            <div class="signatures">
+                <h4>SIGNATURES</h4>
+
+                <div class="sig-grid">
+
+                    <div class="box">
+                        <p>Requested by:</p>
+
+                        <div class="line-space">
+                            <input type="text">
+                        </div>
+
+                        <div class="labels">
+                            <span>Name & Signature</span>
+                            <span>Date</span>
+                        </div>
+
+                        <input type="date" class="date-input">
+                    </div>
+
+                    <div class="box">
+                        <p>Noted by:</p>
+
+                        <div class="line-space">
+                            <input type="text">
+                        </div>
+
+                        <div class="labels">
+                            <span>Immediate Head</span>
+                            <span>Date</span>
+                        </div>
+
+                        <input type="date" class="date-input">
+                    </div>
+
+                    <div class="box barcode-box">
+                        <svg id="barcode"></svg>
+                        <div class="barcode-text" id="formCode"></div>
+                    </div>
+
+                    <div class="box">
+                        <p>Approved by:</p>
+
+                        <div class="line-space">
+                            <input type="text">
+                        </div>
+
+                        <div class="labels">
+                            <span>Administrator</span>
+                            <span>Date</span>
+                        </div>
+
+                        <input type="date" class="date-input">
+                    </div>
+
+                    <div class="box">
+                        <p>Received by:</p>
+
+                        <div class="line-space">
+                            <input type="text">
+                        </div>
+
+                        <div class="labels">
+                            <span>Human Resource</span>
+                            <span>Date</span>
+                        </div>
+
+                        <input type="date" class="date-input">
+                    </div>
+
+                    <div class="box">
+                        <p>Remarks:</p>
+                        <input type="text" class="remarks-input">
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        <script>
+            document.querySelectorAll('.auto-expand').forEach(textarea => {
+                textarea.addEventListener('input', function () {
+                    this.style.height = 'auto';
+                    this.style.height = this.scrollHeight + 'px';
+                });
+            });
+        </script>
+
+        <script>
+            function autoExpand(el) {
+                el.style.height = "auto";
+                el.style.height = el.scrollHeight + "px";
+            }
+
+            document.querySelectorAll('.auto-expand').forEach(el => {
+                el.addEventListener('input', function () {
+                    autoExpand(this);
+                });
+
+                autoExpand(el);
+            });
+
+        </script>
+
+        <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+
+        <script>
+            function getNextNumber() {
+                let lastNumber = localStorage.getItem("leaveFormNumber");
+
+                if (!lastNumber) lastNumber = 0;
+
+                let nextNumber = parseInt(lastNumber) + 1;
+                localStorage.setItem("leaveFormNumber", nextNumber);
+
+                return nextNumber;
+            }
+
+            function padNumber(num) {
+                return String(num).padStart(6, "0");
+            }
+
+            const year = new Date().getFullYear();
+            const number = getNextNumber();
+
+            const formattedText =
+                `CBP1A-LEAVE-FORM-${year}-${padNumber(number)}`;
+
+            document.getElementById("formCode").textContent = formattedText;
+
+            JsBarcode("#barcode", formattedText, {
+                format: "CODE128",
+                lineColor: "#000",
+
+                width: 1.2,        
+                height: 45,        
+                displayValue: false,
+                margin: 0          
+            });
+        </script>
+
+        <script>
+            document.querySelectorAll('.reason-box textarea').forEach(textarea => {
+                textarea.addEventListener('input', function () {
+                    this.style.height = 'auto';
+                    this.style.height = this.scrollHeight + 'px';
+                });
+
+                // initial adjust
+                textarea.style.height = textarea.scrollHeight + 'px';
+            });
+        </script>
+
+</body>
+
+</html>

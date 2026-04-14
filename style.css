@@ -1,0 +1,311 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    border: 1px solid #000;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.logo {
+    width: 70px;
+}
+
+.header-text {
+    text-align: center;
+}
+
+.header-text h2 {
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+.header-text p {
+    font-size: 11px;
+}
+
+/* FORM */
+.form {
+    width: 900px;
+    margin: auto;
+    border: 2px solid #000;
+    padding: 10px;
+}
+
+.title {
+    text-align: center;
+    border: 1px solid #000;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid #000;
+}
+
+.grid-2 div {
+    border-right: 1px solid #000;
+    padding: 5px;
+}
+
+.grid-2 div:last-child {
+    border-right: none;
+}
+
+label {
+    font-size: 12px;
+}
+
+input {
+    border: none;
+    border-bottom: 1px solid #000;
+    width: 100%;
+    outline: none;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+.section {
+    border: 1px solid #000;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+.leave-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+}
+
+.leave-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* PAY OPTIONS FIX */
+.pay-options {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.pay-options label {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+}
+
+.line-space input,
+.remarks-input {
+    border: none;
+    background: transparent;
+    text-align: center;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    padding: 0;
+}
+
+.remarks-input,
+.line-space input {
+    border: none;
+    background: transparent;
+    outline: none;
+    text-align: center;
+    width: 100%;
+    padding: 0;
+    font-size: 14px;
+}
+
+.print-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #2e86de;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+
+/* Hide print button when printing */
+@media print {
+    .print-btn {
+        display: none;
+    }
+}
+
+.row-line {
+    border: 1px solid #000;
+    padding: 5px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.row-line input {
+    width: 120px;
+}
+
+.full {
+    flex: 1;
+}
+
+.signatures {
+    border: 1px solid #000;
+    margin-top: 10px;
+}
+
+.signatures h4 {
+    text-align: center;
+    border-bottom: 1px solid #000;
+    margin: 0;
+    padding: 5px;
+    background-color: bisque;
+}
+
+.sig-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.box {
+    border: 1px solid #000;
+    padding: 5px;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+}
+
+.line-space {
+    flex: 1;
+    border-bottom: 1px solid #000;
+    margin-top: 10px;
+}
+
+.labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+}
+
+.empty {
+    background: transparent;
+}
+
+/* ROW BASE */
+.leave-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 10px 0;
+}
+
+/* LEFT + RIGHT ALIGN */
+.space-between {
+    justify-content: flex-start;
+    /* instead of space-between */
+    gap: 150px;
+    /* control ng layo ng left at right */
+}
+
+/* GROUP (para dikit ang items) */
+.group {
+    display: flex;
+    gap: 20px;
+}
+
+/* LABEL STYLE */
+.leave-row label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+}
+
+/* INPUT */
+.line {
+    border: none;
+    border-bottom: 1px solid #000;
+    outline: none;
+}
+
+.small-input {
+    width: 180px;
+}
+
+/* FULL WIDTH */
+.leave-row.full {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.full-input {
+    width: 100%;
+    margin-top: 5px;
+}
+
+textarea.line {
+    border: none;
+    border-bottom: 1px solid #000;
+    outline: none;
+    width: 100%;
+    resize: none;
+    overflow: hidden;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.barcode-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+
+    height: 120px;
+    overflow: hidden;
+}
+
+.barcode-text {
+    font-size: 9px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#barcode {
+    width: 100% !important;
+    max-width: 100%;
+    height: 50px !important;
+}
+
+.barcode-box svg {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+.reason-box textarea {
+    width: 100%;
+    min-height: 30px;
+    border: none;
+    border-bottom: 1px solid #000;
+    outline: none;
+    resize: none;
+    background: transparent;
+    padding: 3px 0;
+    overflow: hidden;
+    line-height: 1.4;
+}
